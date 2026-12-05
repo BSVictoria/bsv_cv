@@ -183,6 +183,12 @@ section { padding: 84px 0; border-bottom: 1px solid var(--line); }
 .contact a { text-decoration-color: var(--accent); text-underline-offset: 4px; word-break: break-word; }
 @media (max-width: 720px) { .contact { grid-template-columns: 1fr; } }
 footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb, var(--bg) 60%, transparent); font-size: .85rem; }
+.first100 { margin-top: 28px; display: grid; grid-template-columns: 170px 1fr; gap: 20px; align-items: start; padding: 20px 24px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--sage); }
+.first100 .f-title { font-family: var(--display); font-size: 1.2rem; }
+.first100 ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.first100 li { font-size: .93rem; color: var(--muted); line-height: 1.45; }
+.first100 li b { display: block; color: var(--ink); font-weight: 600; margin-bottom: 2px; }
+@media (max-width: 860px) { .first100 { grid-template-columns: 1fr; } .first100 ul { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -217,7 +223,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
     <div class="facts">
       <div><strong>16+ év</strong><span>létesítménygazdálkodási tapasztalat, ebből 6 év üzemeltetési projektvezetőként</span></div>
       <div><strong>5 év</strong><span>CAFM/IWMS rendszerek bevezetése (ArchiFM, IBM TRIRIGA)</span></div>
-      <div><strong>2014 óta</strong><span>a LEO Szakmai Egyesület alapító tagja</span></div>
+      <div><strong>2014 óta</strong><span>a LEO szakmai munkacsoportjainak aktív tagja</span></div>
       <div><strong>25–30%</strong><span>az éves tervszámok rendszeres túlteljesítése</span></div>
     </div>
   </div>
@@ -271,12 +277,12 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <li>
         <span class="step">1. ütem</span>
         <h3>Átlátható ingatlanvagyon</h3>
-        <p>Egységes ingatlan- és eszköznyilvántartás egy CAFM/IWMS rendszerben: az épületek, területek, berendezések, szerződések és költségek egy helyen, összehasonlítható formában. Ez a megalapozott döntések alapja.</p>
+        <p>Egységes ingatlan- és eszköznyilvántartás egy CAFM/IWMS rendszerben: az épületek, területek, berendezések, szerződések és költségek egy helyen, összehasonlítható formában. Ez a megalapozott döntések alapja, és lehetővé teszi az adatok korszerű, akár mesterséges intelligenciával támogatott elemzését is.</p>
       </li>
       <li>
         <span class="step">2. ütem</span>
         <h3>Egységes üzemeltetési standard</h3>
-        <p>Egységes szolgáltatási szintek, folyamatok és teljesítménymutatók (KPI-ok) minden intézmény számára, közös szerződéses és riportálási sablonokkal. Így az épületek teljesítménye egymással és a piaci benchmarkokkal is összevethető.</p>
+        <p>Egységes szolgáltatási szintek, folyamatok és teljesítménymutatók (KPI-ok) minden intézmény számára, közös szerződéses és riportálási sablonokkal. Így az épületek teljesítménye egymással és a piaci benchmarkokkal is összevethető. Az üzemeltetés minősége a LEO-ban kidolgozott MÉRTÉK módszertan alapján folyamatosan, adatalapon mérhető, nem csak egy-egy auditnál.</p>
       </li>
       <li>
         <span class="step">3. ütem</span>
@@ -289,9 +295,17 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
         <p>Az energia- és közműfogyasztás folyamatos monitoringja, a karbonlábnyom rendszeres mérése és épületenkénti dekarbonizációs ütemterv. Így az állami épületek példát mutathatnak a fenntartható működésben.</p>
       </li>
     </ol>
+    <div class="first100">
+      <span class="f-title">Az első 100 nap</span>
+      <ul>
+        <li><b>Meghallgatás:</b> egyeztetés az érintett intézményekkel, üzemeltetőkkel és szolgáltatókkal</li>
+        <li><b>Helyzetfelmérés:</b> az ingatlan- és szerződésállomány, valamint a meglévő adatok áttekintése</li>
+        <li><b>Gyors eredmény:</b> egységes adatstruktúra és mutatórendszer pilotja néhány intézményben</li>
+      </ul>
+    </div>
     <div class="why">
       <h3>Miért én?</h3>
-      <p>Tizenhat éves pályám során az üzemeltetést három nézőpontból ismertem meg: a terepen, ebből hat évig üzemeltetési projektvezetőként, majd öt éve szoftveres oldalon, CAFM/IWMS rendszerek bevezetőjeként. A LEO-ban a szakma közös standardjainak kidolgozásában veszek részt: a benchmarking adattárban, a LEO 310 BIM-ajánlásokban és az üzemeltetés minőségét mérő MÉRTÉK rendszerben. A közszféra működését belülről ismerem: dolgoztam a Közbeszerzési és Ellátási Főigazgatóság országos kórházüzemeltetési projektjén, valamint a Semmelweis Egyetem, az ELTE, a Corvinus Egyetem, az MNB Ingatlan, a Várkapitányság és a Nemzetbiztonsági Szakszolgálat projektjein, emellett KEOP-pályázatokat bíráltam. Workshop-facilitátorként abban is erős vagyok, hogy sok intézményt és szolgáltatót egy irányba mozdítsak.</p>
+      <p>Tizenhat éves pályám során az üzemeltetést három nézőpontból ismertem meg: a terepen, ebből hat évig üzemeltetési projektvezetőként, majd öt éve szoftveres oldalon, CAFM/IWMS rendszerek bevezetőjeként. A LEO-ban a szakma közös standardjainak kidolgozásában veszek részt: a benchmarking adattárban, a LEO 310 BIM-ajánlásokban és az üzemeltetés minőségét mérő MÉRTÉK rendszerben. A közszféra működését belülről ismerem: dolgoztam a Közbeszerzési és Ellátási Főigazgatóság országos kórházüzemeltetési projektjén, valamint a Semmelweis Egyetem, az ELTE, a Corvinus Egyetem, az MNB Ingatlan, a Várkapitányság és a Nemzetbiztonsági Szakszolgálat projektjein, emellett KEOP-pályázatokat bíráltam. Workshop-facilitátorként abban is erős vagyok, hogy sok intézményt és szolgáltatót egy irányba mozdítsak, széles szakmai kapcsolati hálómmal pedig a piaci szereplőket és a szakmai szervezeteket is be tudom vonni.</p>
     </div>
   </div>
 </section>
@@ -310,7 +324,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <article class="ref">
         <div class="meta"><h3>Üzemeltetési projektvezetés</h3><span>Kraft FM Kft. · 2013–2019</span></div>
         <dl>
-          <dt>Portfólió</dt><dd>Elsősorban ipari létesítmények (GDF SUEZ, Dunamenti Erőmű, Hosszúréti Energiaközpont, Dreher Sörgyár), emellett irodaházak (Millpark, Quadrum), különleges projektek (strip mall típusú bevásárlóközpont, büntetés-végrehajtási intézet) és országos hálózatok (UPC, ITSH, Főgáz).</dd>
+          <dt>Portfólió</dt><dd>Elsősorban ipari létesítmények (GDF SUEZ, Dunamenti Erőmű, Hosszúréti Energiaközpont, Dreher Sörgyár), emellett irodaházak (Millpark, Quadrum), különleges projektek (strip mall típusú bevásárlóközpont, büntetés-végrehajtási intézet) és országos hálózatok (UPC, ITSH, Főgáz, Euronics).</dd>
           <dt>Szerepem</dt><dd>A tenderárazástól a megrendelői kapcsolattartáson és a fenntartható üzemeltetésen át a havi kontrollingjelentésig teljes körűen koordináltam a projekteket. Én irányítottam a karbantartó csapatokat és az alvállalkozókat.</dd>
           <dt>Eredmény</dt><dd>Elégedett megrendelők és az éves tervszámok rendszeres, <b>25–30%-os túlteljesítése</b>. Szerződött partnerekkel országos hibaelhárítási hálózatot építettem ki, havária-biztosítással.</dd>
         </dl>
@@ -356,7 +370,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
         <dl>
           <dt>Helyzet</dt><dd>A tervezői BIM-modellek és az üzemeltetési gyakorlat között hiányzott a szakmai és szerződéses kapcsolat, ezért az átadott adatok ritkán voltak közvetlenül felhasználhatók az FM rendszerekben.</dd>
           <dt>Szerepem</dt><dd>A PropTech munkacsoport tagjaként részt veszek az ajánlások kidolgozásában.</dd>
-          <dt>Eredmény</dt><dd>A „BIM által támogatott üzemeltetés” ajánlás 1.0-s verziója 2025 novemberében jelent meg. A lépcsőzetes bevezetéssel és a beszerzéssel bővített 2.0-s verzió 2026-ban készül.</dd>
+          <dt>Eredmény</dt><dd>A „BIM által támogatott üzemeltetés” ajánlás 1.0-s verziója 2025 novemberében jelent meg. A lépcsőzetes bevezetéssel és a beszerzéssel bővített 2.0-s verzió 2026-ban jelent meg.</dd>
         </dl>
       </article>
     </div>
@@ -394,7 +408,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
     </div>
     <div class="comm">
       <article>
-        <div class="since">2014 óta · alapító tag</div>
+        <div class="since">2014 óta</div>
         <h3>LEO Szakmai Egyesület</h3>
         <ul>
           <li>Benchmarking munkacsoport: az FM Benchmarking I–V. kötetek társszerzője, az adattár fejlesztésének koordinátora</li>
@@ -407,15 +421,16 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
         <h3>PET Kupa Egyesület</h3>
         <ul>
           <li>Folyómentő és projektkoordinátor</li>
-          <li>A Szemléletformálás munkacsoport vezetője (2021–2023)</li>
+          <li>A Szemléletformálás és oktatás munkacsoport vezetője (2021–2023)</li>
           <li>A Vállalati kapcsolatok munkacsoport tagja (2021–2025)</li>
-          <li>A Marosi PET Kupa főszervezője és versenyigazgatója</li>
+          <li>Az I. Marosi PET Kupa főszervezője és versenyigazgatója</li>
         </ul>
       </article>
       <article>
         <div class="since">önkéntesként</div>
         <h3>Közösségi események</h3>
         <ul>
+          <li>TED-nagykövet: országosan egy időben, közös témára szervezett beszélgetős esték</li>
           <li>Nyírtelek élő adventi naptárának szervezője, immár negyedik éve</li>
           <li>Az I. és II. Spuri jótékonysági futás társszervezője (2019, 2022), a Bátor Tábor és egy Duchenne-izomdisztrófiával élő kisfiú javára</li>
           <li>A nyírteleki első Tisza Sziget önkéntese, a Tisza színeiben szavazatszámláló</li>
@@ -438,6 +453,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <li><span class="yr">2026</span><div><h3>A belső folyamatok optimalizálása és a hatékony adatelemzés</h3><span>Épületüzemeltetési szakmai nap · MOL székház</span></div></li>
       <li><span class="yr">2025</span><div><h3>Szoftverek, adatok, karbonlábnyom</h3><span>LEO szakmai reggeli</span></div></li>
       <li><span class="yr">2025</span><div><h3>A szoftveres adatgyűjtés szerepe a kórházüzemeltetésben</h3><span>Kórházüzemeltetési szakmai nap · Lurdy Ház</span></div></li>
+      <li><span class="yr">2023</span><div><h3>A jövő benchmark-kutatása</h3><span>Panelbeszélgetés · LEO 10 éves jubileum. Az akkor felvázolt jövőkép azóta részben már megvalósult az adattárban.</span></div></li>
       <li><span class="yr">2022</span><div><h3>Az adatok ereje az FM-ben: miért van szükség adattárházra?</h3><span>HFMC konferencia</span></div></li>
     </ol>
   </div>
@@ -457,6 +473,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
           <li><b>Létesítménygazdálkodási menedzser</b><span>WIFI Hungária · 2014</span></li>
           <li><b>ESG szakértő</b><span>PwC · 2024</span></li>
           <li><b>Üzletfejlesztési szakértő · Power BI alapok · Sikeres vezetői kompetenciák</b><span>LABA · 2022–2023</span></li>
+          <li><b>Akkreditált mozgás- és masszázsterapeuta</b><span>Állami természetgyógyász képzés · 2016</span></li>
           <li><b>Riporteriskola</b><span>KOS-36 · féléves képzés</span></li>
           <li><b>Folyómentő tanfolyam</b><span>Folyóink védelmét szolgáló hulladékmentesítő akciók szervezése és szemléletformálás</span></li>
         </ul>
@@ -466,7 +483,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
         <ul>
           <li><b>Kommunikáció szóban és írásban</b><span>Szakmai cikkek, előadások, workshopok és oktatás</span></li>
           <li><b>Adatalapú szemlélet</b><span>Benchmarking, kontrolling, Power BI</span></li>
-          <li><b>Kapcsolatépítés</b><span>Széles körű FM szakmai kapcsolatrendszer</span></li>
+          <li><b>Kapcsolati tőke</b><span>A közszférától és az egyetemektől a szoftver- és PropTech-szektoron át a vállalati és civil partnerekig</span></li>
           <li><b>Rendszerszemlélet</b><span>Az üzemeltetés, az IT és a fenntarthatóság egységben</span></li>
           <li><b>Nyelvek</b><span>Német: középfok · angol: alapfok</span></li>
         </ul>
