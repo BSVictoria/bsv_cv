@@ -189,6 +189,33 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
 .first100 li { font-size: .93rem; color: var(--muted); line-height: 1.45; }
 .first100 li b { display: block; color: var(--ink); font-weight: 600; margin-bottom: 2px; }
 @media (max-width: 860px) { .first100 { grid-template-columns: 1fr; } .first100 ul { grid-template-columns: 1fr; } }
+.roadmap { margin-top: 32px; display: grid; gap: 16px; }
+.roadmap .rm-title { font-size: 1.4rem; }
+.rm-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--accent); }
+.rm-cols article { padding: 18px 22px 6px 0; display: grid; gap: 10px; align-content: start; }
+.rm-cols article + article { padding-left: 22px; border-left: 1px solid var(--line); }
+.rm-when { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--accent); }
+.rm-cols ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; color: var(--muted); font-size: .94rem; }
+.rm-cols li b { color: var(--ink); font-weight: 600; }
+@media (max-width: 860px) { .rm-cols { grid-template-columns: 1fr; } .rm-cols article + article { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } }
+.trends3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+.trends3 article { padding: 24px 24px 26px 0; display: grid; gap: 10px; align-content: start; }
+.trends3 article + article { padding-left: 24px; border-left: 1px solid var(--line); }
+.trends3 .t-n { font-family: var(--display); font-size: 1.6rem; color: var(--accent); line-height: 1; }
+.trends3 h3 { font-size: 1.25rem; }
+.trends3 p { margin: 0; color: var(--muted); font-size: .96rem; }
+.bridge { margin-bottom: 28px; padding: 22px 26px; border-radius: 6px; background: var(--ink); color: var(--bg); display: grid; gap: 8px; }
+.bridge h3 { font-size: 1.3rem; color: var(--bg); }
+.bridge p { margin: 0; color: color-mix(in srgb, var(--bg) 82%, transparent); max-width: 80ch; }
+.bridge b { color: var(--bg); }
+.pilot { margin-top: 28px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px; padding: 24px 26px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); }
+.pilot .p-kicker { font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--accent); }
+.pilot h3 { font-size: 1.35rem; margin: 6px 0 8px; }
+.pilot p { margin: 0 0 10px; color: var(--muted); }
+.pilot ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: var(--muted); font-size: .95rem; }
+.pilot ul b { color: var(--ink); font-weight: 600; }
+.pilot .roles { border-left: 1px solid var(--line); padding-left: 24px; display: grid; gap: 10px; align-content: start; }
+@media (max-width: 860px) { .trends3 { grid-template-columns: 1fr; } .trends3 article + article { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } .pilot { grid-template-columns: 1fr; } .pilot .roles { border-left: 0; padding-left: 0; } }
 </style>
 </head>
 <body>
@@ -197,8 +224,9 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
   <div class="wrap">
     <a class="brand" href="#top">Berberovics-Sóvári Viktória</a>
     <ul>
+      <li><a href="#most">Miért most</a></li>
+      <li><a href="#kozszfera">Küldetés</a></li>
       <li><a href="#erossegek">Szakterületek</a></li>
-      <li><a href="#kozszfera">Közszféra</a></li>
       <li><a href="#referenciak">Referenciák</a></li>
       <li><a href="#eletut">Életút</a></li>
       <li><a href="#kozosseg">Közösség</a></li>
@@ -214,7 +242,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <div class="eyebrow">FM tanácsadó · FM vezető</div>
       <h1>Az épület akkor működik jól, ha az emberek is jól működnek benne.</h1>
       <p class="motto">Fenntartható működést tervezek: <em>szoftverben</em>, <em>épületben</em> és <em>közösségben</em>.</p>
-      <p class="lead">Tizenhat éve dolgozom a létesítménygazdálkodásban: az épületüzemeltetés gyakorlatából érkeztem, ma CAFM/IWMS rendszerek bevezetésével foglalkozom (ArchiFM, IBM TRIRIGA). Célom, hogy a teljes állami ingatlanvagyon üzemeltetését stratégiai szinten építsem fel és valósítsam meg, egységes gyakorlattal, jelentős költségmegtakarítással és mérhetően csökkenő karbonlábnyommal.</p>
+      <p class="lead"><strong>Minden beruházás egy évtizedekig tartó üzemeltetés kezdete.</strong> Tizenhat éve dolgozom a létesítménygazdálkodásban: az épületüzemeltetés gyakorlatából érkeztem, ma CAFM/IWMS rendszerek bevezetésével foglalkozom (ArchiFM, IBM TRIRIGA). Célom, hogy a teljes állami ingatlanvagyon üzemeltetését stratégiai szinten építsem fel és valósítsam meg, egységes gyakorlattal, jelentős költségmegtakarítással és mérhetően csökkenő karbonlábnyommal.</p>
       <div class="cta">
         <a class="btn primary" href="#kapcsolat">Kapcsolatfelvétel</a>
         <a class="btn ghost" href="#referenciak">Referenciák</a>
@@ -224,12 +252,124 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <div><strong>16+ év</strong><span>létesítménygazdálkodási tapasztalat, ebből 6 év üzemeltetési projektvezetőként</span></div>
       <div><strong>5 év</strong><span>CAFM/IWMS rendszerek bevezetése (ArchiFM, IBM TRIRIGA)</span></div>
       <div><strong>2014 óta</strong><span>a LEO szakmai munkacsoportjainak aktív tagja</span></div>
-      <div><strong>25–30%</strong><span>az éves tervszámok rendszeres túlteljesítése</span></div>
+      <div><strong>230</strong><span>kórházi telephely FM-folyamatai az országos kórházüzemeltetés (KEF) rendszerében, 5000 bejelentővel</span></div>
     </div>
   </div>
 </header>
 
 <main>
+
+
+<section id="most">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="level">Miért most</div>
+      <div>
+        <h2>Most dől el, hogyan kezeli az állam a vagyonát</h2>
+        <p>Az állami ingatlanvagyon üzemeltetése egyszerre gazdasági, szakmai és társadalmi kérdés. Három ok, amiért most érdemes rendszerszinten hozzányúlni.</p>
+      </div>
+    </div>
+    <div class="trends3">
+      <article><span class="t-n">01</span><h3>Visszakerülő és bővülő állami vagyon</h3><p>A korábbi alapítványi vagyon visszakerült az államhoz. Az épületek egységes, átlátható és elszámoltatható kezelést igényelnek, a pályaudvaroktól a műemlékekig.</p></article>
+      <article><span class="t-n">02</span><h3>A beruházásból üzemeltetés lesz</h3><p>Egy épület életciklus-költségeinek nagyobbik része az üzemeltetés során keletkezik. Ha az üzemeltetés már a tervezéskor szempont, és az adatok BIM-alapon átadhatók, a beruházás valóban megtérül.</p></article>
+      <article><span class="t-n">03</span><h3>Energia, fenntarthatóság, átláthatóság</h3><p>Az energiaköltségek és az uniós épületenergetikai előírások mérhető megtakarítást és dekarbonizációt várnak el. A közpénz felhasználásának pedig adatokkal igazolhatónak kell lennie.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="kozszfera">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="level">Küldetés</div>
+      <div>
+        <h2>Az állami ingatlanvagyon egységes üzemeltetése</h2>
+        <p>Az állami épületek ma sokféle gyakorlat, szerződéses konstrukció és adatstruktúra szerint működnek. Célom, hogy ezekből egységes, mérhető és fenntartható rendszer épüljön: stratégiai szinten megtervezve és a napi működésig következetesen végigvezetve.</p>
+      </div>
+    </div>
+    <div class="bridge">
+      <h3>Kiindulópont: a beruházás és az üzemeltetés összekötése</h3>
+      <p>A minisztérium beruházási döntései évtizedekre meghatározzák az üzemeltetési költségeket. Azon dolgoznék, hogy minden új beruházásnál már a tervezéskor érvényesüljön az üzemeltetési szempont, és a kész épület adatai a <b>LEO 310 BIM-ajánlás</b> szerint közvetlenül átkerüljenek az üzemeltetési rendszerbe. Ennek az ajánlásnak a kidolgozásában magam is részt veszek.</p>
+    </div>
+    <ol class="phases">
+      <li>
+        <span class="step">1. lépés</span>
+        <h3>Átlátható ingatlanvagyon</h3>
+        <p>Egységes ingatlan- és eszköznyilvántartás egy CAFM/IWMS rendszerben: az épületek, területek, berendezések, szerződések és költségek egy helyen, összehasonlítható formában. Ez a megalapozott döntések alapja, és lehetővé teszi az adatok korszerű, akár mesterséges intelligenciával támogatott elemzését is.</p>
+      </li>
+      <li>
+        <span class="step">2. lépés</span>
+        <h3>Egységes üzemeltetési standard</h3>
+        <p>Egységes szolgáltatási szintek, folyamatok és teljesítménymutatók (KPI-ok) minden intézmény számára, közös szerződéses és riportálási sablonokkal. Így az épületek teljesítménye egymással és a piaci benchmarkokkal is összevethető. Az üzemeltetés minősége a LEO-ban kidolgozott MÉRTÉK módszertan alapján folyamatosan, adatalapon mérhető, nem csak egy-egy auditnál.</p>
+      </li>
+      <li>
+        <span class="step">3. lépés</span>
+        <h3>Költségmegtakarítás</h3>
+        <p>Összevont beszerzés, tudatos szolgáltatásmenedzsment és a párhuzamos feladatellátás megszüntetése. A megtakarítást nem becslések, hanem mérhető adatok igazolják.</p>
+      </li>
+      <li>
+        <span class="step">4. lépés</span>
+        <h3>Karbonlábnyom-csökkentés</h3>
+        <p>Az energia- és közműfogyasztás folyamatos monitoringja, a karbonlábnyom rendszeres mérése és épületenkénti dekarbonizációs ütemterv. Így az állami épületek példát mutathatnak a fenntartható működésben.</p>
+      </li>
+    </ol>
+    <div class="roadmap">
+      <h3 class="rm-title">Ütemterv</h3>
+      <div class="rm-cols">
+        <article>
+          <span class="rm-when">Első 100 nap</span>
+          <ul>
+            <li><b>Meghallgatás:</b> egyeztetés az érintett intézményekkel, üzemeltetőkkel és szolgáltatókkal</li>
+            <li><b>Helyzetfelmérés:</b> az ingatlan- és szerződésállomány, valamint a meglévő adatok áttekintése</li>
+            <li>Az egységes adatstruktúra és mutatórendszer kidolgozása, a pilot intézmények kiválasztása</li>
+          </ul>
+        </article>
+        <article>
+          <span class="rm-when">Első év</span>
+          <ul>
+            <li>CAFM/IWMS-alapú nyilvántartás a pilot intézményekben</li>
+            <li>Egységes szolgáltatási szintek, KPI-ok és szerződésminták</li>
+            <li>Energia- és közműmonitoring indítása</li>
+            <li>Az első adatalapú megtakarítási jelentés</li>
+          </ul>
+        </article>
+        <article>
+          <span class="rm-when">Második–harmadik év</span>
+          <ul>
+            <li>Kiterjesztés a teljes állami ingatlanvagyonra</li>
+            <li>Összevont beszerzések, egységes szolgáltatásmenedzsment</li>
+            <li>Folyamatos minőségmérés a MÉRTÉK módszertan alapján</li>
+            <li>Épületenkénti dekarbonizációs ütemterv, mérhető megtakarítás és csökkenő karbonlábnyom</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+    <div class="pilot">
+      <div>
+        <span class="p-kicker">Javasolt pilot</span>
+        <h3>A minisztérium saját portfóliója</h3>
+        <p>Az egységes üzemeltetési modell a minisztérium saját ingatlanain mutathatná meg leggyorsabban az eredményeit:</p>
+        <ul>
+          <li><b>Pályaudvarok és MÁV-ingatlanok:</b> nagy forgalmú, összetett üzemeltetési környezet</li>
+          <li><b>A minisztériumhoz került volt alapítványi épületek</b>, például a budai Várnegyed és a Millenáris: értékes, egyedi üzemeltetési igényű ingatlanok. A Várkapitányság ArchiFM-implementációjából ismerem az itteni üzemeltetési sajátosságokat.</li>
+          <li><b>A minisztérium intézményei:</b> gyorsan mérhető, jól összehasonlítható épületek</li>
+        </ul>
+      </div>
+      <div class="roles">
+        <span class="p-kicker">Ahol a legtöbbet tudnám hozzátenni</span>
+        <ul>
+          <li>Az állami létesítménygazdálkodás egységesítéséért felelős vezető (főosztályvezetői vagy miniszteri biztosi szinten)</li>
+          <li>Egy állami vagyonkezelő vagy szolgáltató központ FM-vezetése</li>
+          <li>Stratégiai FM-tanácsadó a beruházások üzemeltetési szempontú előkészítéséhez</li>
+        </ul>
+      </div>
+    </div>
+    <div class="why">
+      <h3>Miért én?</h3>
+      <p>Tizenhat éves pályám során az üzemeltetést három nézőpontból ismertem meg: a terepen, ebből hat évig üzemeltetési projektvezetőként, majd öt éve szoftveres oldalon, CAFM/IWMS rendszerek bevezetőjeként. A LEO-ban a szakma közös standardjainak kidolgozásában veszek részt: a benchmarking adattárban, a LEO 310 BIM-ajánlásokban és az üzemeltetés minőségét mérő MÉRTÉK rendszerben. A közszféra működését belülről ismerem: dolgoztam a Közbeszerzési és Ellátási Főigazgatóság országos kórházüzemeltetési projektjén (230 kórházi telephely, 5000 bejelentő), a Semmelweis Egyetem Szent Rókus Kórházának teljes FM-átvilágításán, valamint az ELTE, a Corvinus Egyetem, az MNB Ingatlan, a Várkapitányság és a Nemzetbiztonsági Szakszolgálat projektjein, emellett KEOP-pályázatokat bíráltam. Workshop-facilitátorként abban is erős vagyok, hogy sok intézményt és szolgáltatót egy irányba mozdítsak, széles szakmai kapcsolati hálómmal pedig a piaci szereplőket és a szakmai szervezeteket is be tudom vonni.</p>
+    </div>
+  </div>
+</section>
+
 <section id="erossegek">
   <div class="wrap">
     <div class="sec-head">
@@ -264,52 +404,6 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
   </div>
 </section>
 
-<section id="kozszfera">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="level">Küldetés</div>
-      <div>
-        <h2>Az állami ingatlanvagyon egységes üzemeltetése</h2>
-        <p>Az állami épületek ma sokféle gyakorlat, szerződéses konstrukció és adatstruktúra szerint működnek. Célom, hogy ezekből egységes, mérhető és fenntartható rendszer épüljön: stratégiai szinten megtervezve és a napi működésig következetesen végigvezetve.</p>
-      </div>
-    </div>
-    <ol class="phases">
-      <li>
-        <span class="step">1. ütem</span>
-        <h3>Átlátható ingatlanvagyon</h3>
-        <p>Egységes ingatlan- és eszköznyilvántartás egy CAFM/IWMS rendszerben: az épületek, területek, berendezések, szerződések és költségek egy helyen, összehasonlítható formában. Ez a megalapozott döntések alapja, és lehetővé teszi az adatok korszerű, akár mesterséges intelligenciával támogatott elemzését is.</p>
-      </li>
-      <li>
-        <span class="step">2. ütem</span>
-        <h3>Egységes üzemeltetési standard</h3>
-        <p>Egységes szolgáltatási szintek, folyamatok és teljesítménymutatók (KPI-ok) minden intézmény számára, közös szerződéses és riportálási sablonokkal. Így az épületek teljesítménye egymással és a piaci benchmarkokkal is összevethető. Az üzemeltetés minősége a LEO-ban kidolgozott MÉRTÉK módszertan alapján folyamatosan, adatalapon mérhető, nem csak egy-egy auditnál.</p>
-      </li>
-      <li>
-        <span class="step">3. ütem</span>
-        <h3>Költségmegtakarítás</h3>
-        <p>Összevont beszerzés, tudatos szolgáltatásmenedzsment és a párhuzamos feladatellátás megszüntetése. A megtakarítást nem becslések, hanem mérhető adatok igazolják.</p>
-      </li>
-      <li>
-        <span class="step">4. ütem</span>
-        <h3>Karbonlábnyom-csökkentés</h3>
-        <p>Az energia- és közműfogyasztás folyamatos monitoringja, a karbonlábnyom rendszeres mérése és épületenkénti dekarbonizációs ütemterv. Így az állami épületek példát mutathatnak a fenntartható működésben.</p>
-      </li>
-    </ol>
-    <div class="first100">
-      <span class="f-title">Az első 100 nap</span>
-      <ul>
-        <li><b>Meghallgatás:</b> egyeztetés az érintett intézményekkel, üzemeltetőkkel és szolgáltatókkal</li>
-        <li><b>Helyzetfelmérés:</b> az ingatlan- és szerződésállomány, valamint a meglévő adatok áttekintése</li>
-        <li><b>Gyors eredmény:</b> egységes adatstruktúra és mutatórendszer pilotja néhány intézményben</li>
-      </ul>
-    </div>
-    <div class="why">
-      <h3>Miért én?</h3>
-      <p>Tizenhat éves pályám során az üzemeltetést három nézőpontból ismertem meg: a terepen, ebből hat évig üzemeltetési projektvezetőként, majd öt éve szoftveres oldalon, CAFM/IWMS rendszerek bevezetőjeként. A LEO-ban a szakma közös standardjainak kidolgozásában veszek részt: a benchmarking adattárban, a LEO 310 BIM-ajánlásokban és az üzemeltetés minőségét mérő MÉRTÉK rendszerben. A közszféra működését belülről ismerem: dolgoztam a Közbeszerzési és Ellátási Főigazgatóság országos kórházüzemeltetési projektjén, valamint a Semmelweis Egyetem, az ELTE, a Corvinus Egyetem, az MNB Ingatlan, a Várkapitányság és a Nemzetbiztonsági Szakszolgálat projektjein, emellett KEOP-pályázatokat bíráltam. Workshop-facilitátorként abban is erős vagyok, hogy sok intézményt és szolgáltatót egy irányba mozdítsak, széles szakmai kapcsolati hálómmal pedig a piaci szereplőket és a szakmai szervezeteket is be tudom vonni.</p>
-    </div>
-  </div>
-</section>
-
 <section id="referenciak">
   <div class="wrap">
     <div class="sec-head">
@@ -340,7 +434,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <article class="ref">
         <div class="meta"><h3>IWMS bevezetés</h3><span>Bee Wise Kft. · IBM TRIRIGA · 2024–</span></div>
         <dl>
-          <dt>Projektek</dt><dd>Elsősorban a kórházüzemeltetés szoftveres támogatása: a Közbeszerzési és Ellátási Főigazgatóság (KEF) országos kórházüzemeltetése és a Semmelweis Egyetem pilotprojektje, valamint a Yettel.</dd>
+          <dt>Projektek</dt><dd>Elsősorban a kórházüzemeltetés szoftveres támogatása: a Közbeszerzési és Ellátási Főigazgatóság (KEF) országos kórházüzemeltetése <b>230 kórházi telephellyel és 5000 kórházi bejelentővel</b>, a teljes FM-folyamat ismeretével; a Semmelweis Egyetem pilotprojektje, a <b>Szent Rókus Kórház</b> szoftverbevezetése és teljes FM-folyamatainak átvilágítása; valamint a Yettel.</dd>
           <dt>Szerepem</dt><dd>Workshopokat szervezek és vezetek az FM folyamatok optimalizálása és a digitalizáció kiterjesztése érdekében. A projektben az üzemeltetői szakmai szemléletet képviselem, és részt veszek az implementációban, valamint a rendszer optimalizálásában és továbbfejlesztésében.</dd>
           <dt>Eredmény</dt><dd>Átlátható és ellenőrzött pénzügyi és üzemeltetési folyamatok, egyértelmű funkciók, gördülékenyebb rendszerhasználat. Digitális elszámolás <b>elektronikus teljesítésigazolással</b> és többszintű jóváhagyási rendszerrel.</dd>
         </dl>
@@ -433,7 +527,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
           <li>TED-nagykövet: országosan egy időben, közös témára szervezett beszélgetős esték</li>
           <li>Nyírtelek élő adventi naptárának szervezője, immár negyedik éve</li>
           <li>Az I. és II. Spuri jótékonysági futás társszervezője (2019, 2022), a Bátor Tábor és egy Duchenne-izomdisztrófiával élő kisfiú javára</li>
-          <li>A nyírteleki első Tisza Sziget önkéntese, a Tisza színeiben szavazatszámláló</li>
+          <li>Választási szavazatszámláló, helyi közösségi önkéntes</li>
         </ul>
       </article>
     </div>
@@ -509,7 +603,7 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <div class="level">Kapcsolat</div>
       <div>
         <h2>Lépjünk kapcsolatba</h2>
-        <p>Szeretném tudásomat közszolgálati szinten is kamatoztatni, ahol a fenntartható és hatékony működés társadalmi szintű hatást érhet el. FM tanácsadói vagy FM vezetői feladatkörben szívesen veszek részt az állami ingatlanvagyon üzemeltetésének megújításában.</p>
+        <p>Szeretném tudásomat közszolgálati szinten is kamatoztatni, ahol a fenntartható és hatékony működés társadalmi szintű hatást érhet el. Szívesen veszek részt az állami ingatlanvagyon üzemeltetésének megújításában, és örömmel bemutatom személyesen is a koncepciómat.</p>
       </div>
     </div>
     <div class="contact">
