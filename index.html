@@ -216,6 +216,12 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
 .pilot ul b { color: var(--ink); font-weight: 600; }
 .pilot .roles { border-left: 1px solid var(--line); padding-left: 24px; display: grid; gap: 10px; align-content: start; }
 @media (max-width: 860px) { .trends3 { grid-template-columns: 1fr; } .trends3 article + article { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } .pilot { grid-template-columns: 1fr; } .pilot .roles { border-left: 0; padding-left: 0; } }
+
+.phases .key { margin: 0; color: var(--ink); font-weight: 600; font-size: 1.02rem; line-height: 1.45; }
+.phases .pts { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.phases .pts li { display: block; padding: 0 0 0 16px; border: 0; position: relative; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+.phases .pts li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--sage); }
+.phases .proof { margin: 2px 0 0; padding: 10px 12px; background: rgba(51,105,138,.08); border-left: 3px solid var(--accent); font-size: .92rem; color: var(--ink); line-height: 1.45; }
 </style>
 </head>
 <body>
@@ -294,22 +300,42 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
       <li>
         <span class="step">1. lépés</span>
         <h3>Átlátható ingatlanvagyon</h3>
-        <p>Egységes ingatlan- és eszköznyilvántartás egy CAFM/IWMS rendszerben: az épületek, területek, berendezések, szerződések és költségek egy helyen, összehasonlítható formában. Ez a megalapozott döntések alapja, és lehetővé teszi az adatok korszerű, akár mesterséges intelligenciával támogatott elemzését is. Ezt szakmai szinten már megvalósítottuk: a LEO Adattár projektvezetőjeként egy mesterséges intelligenciával támogatott rendszer fejlesztését vezettem, amely a hazai épületüzemeltetési adatokat gyűjti és teszi összehasonlíthatóvá. Hazai viszonylatban úttörő fejlesztés.</p>
+        <p class="key">Minden adat egy helyen: ez a megalapozott döntések alapja.</p>
+        <ul class="pts">
+          <li>Egységes CAFM/IWMS nyilvántartás: épületek, eszközök, szerződések, költségek</li>
+          <li>Összehasonlítható adatok, mesterséges intelligenciával támogatott elemzés</li>
+        </ul>
+        <p class="proof"><b>Már megvalósítottam:</b> a LEO Adattár projektvezetőjeként egy MI-vel támogatott, hazai viszonylatban úttörő FM-adatrendszer fejlesztését vezettem.</p>
       </li>
       <li>
         <span class="step">2. lépés</span>
         <h3>Egységes üzemeltetési standard</h3>
-        <p><b>Minden fejlesztés, implementáció és optimalizálás a riportokkal kezdődik.</b> Először azt határozzuk meg, milyen döntésekhez milyen adatra van szükség, és csak ezután építjük fel hozzá a folyamatokat és a rendszert. Így a rendszer a vezetői kérdésekre ad választ, nem öncélú adatgyűjtés lesz. <b>Közös mutatók:</b> egységes szolgáltatási szintek, folyamatok és teljesítménymutatók (KPI-ok) minden intézmény számára, közös szerződéses és riportálási sablonokkal. <b>Összevethető teljesítmény:</b> az épületek egymással és a piaci benchmarkokkal is összemérhetők. <b>Folyamatos minőségmérés:</b> az üzemeltetés minősége a LEO-ban kidolgozott MÉRTÉK módszertan alapján folyamatosan, adatalapon mérhető, nem csak egy-egy auditnál.</p>
+        <p class="key">Minden fejlesztés, implementáció és optimalizálás a riportokkal kezdődik.</p>
+        <ul class="pts">
+          <li>Előbb a döntésekhez szükséges adat, utána a rendszer</li>
+          <li>Közös KPI-ok, szerződés- és riportsablonok minden intézménynek</li>
+          <li>Folyamatos minőségmérés a LEO MÉRTÉK módszertanával, nem csak auditkor</li>
+        </ul>
       </li>
       <li>
         <span class="step">3. lépés</span>
         <h3>Költségmegtakarítás</h3>
-        <p>A megtakarítás nem egyetlen nagy lépésből, hanem több, egymást erősítő forrásból jön. <b>Összevont beszerzés:</b> több intézmény igényeit közös keretszerződésekbe vonjuk, így jobb árat és egységes minőséget kapunk. <b>Tudatos szolgáltatásmenedzsment:</b> a kifizetés a mért teljesítményhez kötődik, nem a vállalt órákhoz. <b>Tervezett karbantartás:</b> a megelőző karbantartás olcsóbb, mint a hibaelhárítás, és meghosszabbítja az eszközök élettartamát. <b>Párhuzamosságok megszüntetése:</b> ahol több intézmény ugyanazt a feladatot külön szervezi, ott közös megoldást építünk. A benchmark-adatok megmutatják, hol tér el egy épület költsége az indokolttól. Így a megtakarítást nem becslések, hanem mérhető adatok igazolják.</p>
+        <p class="key">A megtakarítást mérhető adatok igazolják, nem becslések.</p>
+        <ul class="pts">
+          <li>Összevont beszerzés, közös keretszerződésekkel</li>
+          <li>Teljesítményalapú kifizetés és tervezett karbantartás</li>
+          <li>Párhuzamosságok megszüntetése, benchmark-alapú kontroll</li>
+        </ul>
       </li>
       <li>
         <span class="step">4. lépés</span>
         <h3>Karbonlábnyom-csökkentés</h3>
-        <p>A dekarbonizáció az üzemeltetés napi gyakorlatában dől el. <b>Folyamatos energiamonitoring:</b> okosmérőkkel és épületfelügyeleti rendszerekkel az energia- és közműfogyasztás valós időben követhető. <b>Egységes karbonlábnyom-mérés:</b> épületenként, közös módszertannal, így az eredmények összevethetők és riportálhatók. <b>Épületenkénti dekarbonizációs ütemterv:</b> az adatok alapján rangsoroljuk a beavatkozásokat, a gyors, olcsó beállításoktól a felújításokig. <b>Felkészülés az uniós követelményekre:</b> 2028-tól az állami tulajdonú új épületeknek nulla kibocsátásúnak kell lenniük, ehhez már a tervezéskor az üzemeltetési adatokra kell támaszkodni. Így az állami épületek példát mutathatnak a fenntartható működésben.</p>
+        <p class="key">Ami nincs mérve, azt nem lehet csökkenteni.</p>
+        <ul class="pts">
+          <li>Folyamatos energia- és közműmonitoring</li>
+          <li>Épületenkénti karbonlábnyom és dekarbonizációs ütemterv</li>
+          <li>Felkészülés az EU-szabályra: 2028-tól nulla kibocsátású új középületek</li>
+        </ul>
       </li>
     </ol>
     <div class="roadmap">
