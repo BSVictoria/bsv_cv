@@ -222,6 +222,46 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
 .phases .pts li { display: block; padding: 0 0 0 16px; border: 0; position: relative; color: var(--muted); font-size: .95rem; line-height: 1.5; }
 .phases .pts li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--sage); }
 .phases .proof { margin: 2px 0 0; padding: 10px 12px; background: rgba(51,105,138,.08); border-left: 3px solid var(--accent); font-size: .92rem; color: var(--ink); line-height: 1.45; }
+
+/* életciklus-ábra */
+.lifecycle { margin: 36px 0 0; padding: 30px 32px 26px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.lifecycle .lc-title { font-size: 1.3rem; margin: 0 0 22px; }
+.lifecycle svg { display: block; width: 100%; height: auto; overflow: visible; font-family: var(--body); }
+.lc-mob { display: none !important; }
+.lc-cap { font-size: 14px; fill: var(--muted); }
+.lc-lab { font-size: 15px; font-weight: 600; fill: var(--ink); }
+.lc-inv { fill: var(--sage); }
+.lc-op { fill: var(--accent); }
+.lc-in { font-size: 14px; font-weight: 600; fill: #17273A; }
+.lc-in-op { fill: var(--bg); }
+.lc-key { font-size: 13px; fill: var(--muted); }
+.lc-box { fill: var(--bg); stroke: var(--line); stroke-width: 1.5; }
+.lc-box-inv { stroke: var(--sage); }
+.lc-box-op { stroke: var(--accent); }
+.lc-bt { font-size: 15px; font-weight: 600; fill: var(--ink); }
+.lc-ba { font-size: 13.5px; fill: var(--muted); }
+.lc-ex { font-size: 13px; fill: var(--accent); }
+.lc-gap { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 5 6; }
+.lc-lead { fill: none; stroke: var(--muted); stroke-width: 1; opacity: .6; }
+.lc-gap-t { font-size: 14px; font-style: italic; fill: var(--ink); }
+.lc-bridge { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; }
+.lc-pill { fill: var(--surface); stroke: var(--accent); stroke-width: 1.2; }
+.lc-bridge-t { font-size: 14px; font-weight: 600; fill: var(--accent); }
+.lifecycle figcaption { margin-top: 18px; display: grid; gap: 8px; max-width: 78ch; }
+.lc-sum { margin: 0; color: var(--ink); font-size: .98rem; }
+.lc-src { margin: 0; color: var(--muted); font-size: .84rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .lifecycle .lc-bar rect { transform-box: fill-box; transform-origin: left center; transition: transform 1.1s cubic-bezier(.3,.7,.2,1); }
+  .lifecycle .lc-bar .lc-op { transition-delay: .25s; }
+  .lifecycle:not(.lc-on) .lc-bar rect { transform: scaleX(0); }
+  .lifecycle .lc-bridge { transition: stroke-dashoffset 1.3s ease .8s; stroke-dasharray: 1400; }
+  .lifecycle:not(.lc-on) .lc-bridge { stroke-dashoffset: 1400; }
+}
+@media (max-width: 760px) {
+  .lifecycle { padding: 22px 18px 20px; }
+  .lc-desk { display: none !important; }
+  .lc-mob { display: block !important; }
+}
 </style>
 </head>
 <body>
@@ -277,9 +317,78 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
     </div>
     <div class="trends3">
       <article><span class="t-n">01</span><h3>Visszakerülő és bővülő állami vagyon</h3><p>A korábbi alapítványi vagyon visszakerült az államhoz. Az épületek egységes, átlátható és elszámoltatható kezelést igényelnek, a pályaudvaroktól a műemlékekig.</p></article>
-      <article><span class="t-n">02</span><h3>A beruházásból üzemeltetés lesz</h3><p>Egy épület életciklus-költségeinek jellemzően 60–80%-a az üzemeltetés során keletkezik. Ha az üzemeltetés már a tervezéskor szempont, és az adatok BIM-alapon átadhatók, a beruházás valóban megtérül. Ez különösen igaz a Wekerle Lakásépítési Programra: a bérlakások évtizedekig közösségi kézben maradnak, így a megfizethető bérleti díj egyik kulcsa a kiszámítható üzemeltetés.</p></article>
+      <article><span class="t-n">02</span><h3>A beruházásból üzemeltetés lesz</h3><p>Ha az üzemeltetés már a tervezéskor szempont, és az adatok BIM-alapon átadhatók, a beruházás valóban megtérül. Ez különösen igaz a Wekerle Lakásépítési Programra: a bérlakások évtizedekig közösségi kézben maradnak, így a megfizethető bérleti díj egyik kulcsa a kiszámítható üzemeltetés.</p></article>
       <article><span class="t-n">03</span><h3>Energia, fenntarthatóság, átláthatóság</h3><p>Az energiaköltségek és az uniós épületenergetikai előírások mérhető megtakarítást és dekarbonizációt várnak el. A közpénz felhasználásának pedig adatokkal igazolhatónak kell lennie.</p></article>
     </div>
+    <figure class="lifecycle">
+      <h3 class="lc-title">Ahol a beruházás üzemeltetéssé válik</h3>
+      <svg class="lc-desk" viewBox="0 0 1000 410" role="img" aria-labelledby="lc-t lc-d">
+<title id="lc-t">Az épület életciklusa: költségmegoszlás és adatátadás</title>
+<desc id="lc-d">Német benchmark szerint egy irodaépület életciklus-költségének 18%-a beruházás és 82%-a üzemeltetés és felújítás, egy oktatási épületnél 28% és 72%. Alatta a tervezés és beruházás, a tulajdonosi szint és az üzemeltetés között két átadási pont van, ahol az életciklus-adat elvész; a LEO 310 BIM-alapú adatátadási ajánlás hidat ver a kettő fölött.</desc>
+<text class="lc-cap" x="0" y="14">Az életciklus-költség megoszlása, 50 év</text>
+<text class="lc-lab" x="0" y="50">Irodaépület</text>
+<g class="lc-bar"><rect class="lc-inv" x="0" y="60" width="180" height="38" rx="4"/><rect class="lc-op" x="182" y="60" width="818" height="38" rx="4"/></g>
+<text class="lc-in" x="12" y="84">Beruházás 18%</text>
+<text class="lc-in lc-in-op" x="196" y="84">Üzemeltetés és felújítás 82%</text>
+<text class="lc-lab" x="0" y="130">Oktatási épület</text>
+<g class="lc-bar"><rect class="lc-inv" x="0" y="140" width="280" height="38" rx="4"/><rect class="lc-op" x="282" y="140" width="718" height="38" rx="4"/></g>
+<text class="lc-in" x="12" y="164">Beruházás 28%</text>
+<text class="lc-in lc-in-op" x="296" y="164">Üzemeltetés és felújítás 72%</text>
+
+<text class="lc-cap" x="0" y="226">Ki viszi tovább az épület adatait?</text>
+<path class="lc-bridge" d="M90,284 C90,246 140,242 300,242 L620,242 C760,242 775,246 775,284"/>
+<rect class="lc-pill" x="320" y="229" width="290" height="26" rx="13"/>
+<text class="lc-bridge-t" x="465" y="247" text-anchor="middle">LEO 310: BIM-alapú adatátadás</text>
+<rect class="lc-box lc-box-inv" x="0" y="284" width="180" height="66" rx="8"/>
+<text class="lc-bt" x="90" y="312" text-anchor="middle">Tervezés és beruházás</text>
+<text class="lc-ba" x="90" y="333" text-anchor="middle">KBM</text>
+<rect class="lc-box" x="250" y="284" width="230" height="66" rx="8"/>
+<text class="lc-bt" x="365" y="312" text-anchor="middle">Tulajdonosi szint</text>
+<text class="lc-ba" x="365" y="333" text-anchor="middle">PM / MNV</text>
+<rect class="lc-box lc-box-op" x="550" y="284" width="450" height="66" rx="8"/>
+<text class="lc-bt" x="775" y="312" text-anchor="middle">Üzemeltetés</text>
+<text class="lc-ba" x="775" y="333" text-anchor="middle">intézmények, szolgáltatók</text>
+<text class="lc-ex" x="775" y="374" text-anchor="middle">például 230 kórházi telephely a KEF rendszerében</text>
+<line class="lc-gap" x1="184" y1="317" x2="246" y2="317"/>
+<line class="lc-gap" x1="484" y1="317" x2="546" y2="317"/>
+<path class="lc-lead" d="M215,323 L215,368 L320,382 M515,323 L515,368 L410,382"/>
+<text class="lc-gap-t" x="365" y="400" text-anchor="middle">Itt vész el az életciklus-adat</text>
+</svg>
+      <svg class="lc-mob" viewBox="0 0 360 624" role="img" aria-labelledby="lc-tm lc-dm">
+<title id="lc-tm">Az épület életciklusa: költségmegoszlás és adatátadás</title>
+<desc id="lc-dm">Irodaépület: 18% beruházás, 82% üzemeltetés és felújítás. Oktatási épület: 28% és 72%. Tervezés és beruházás, tulajdonosi szint, üzemeltetés: a két átadásnál elvész az életciklus-adat, a LEO 310 BIM-alapú adatátadás áthidalja.</desc>
+<text class="lc-cap" x="0" y="14">Az életciklus-költség megoszlása, 50 év</text>
+<text class="lc-lab" x="0" y="46">Irodaépület</text>
+<g class="lc-bar"><rect class="lc-inv" x="0" y="56" width="65" height="34" rx="4"/><rect class="lc-op" x="67" y="56" width="293" height="34" rx="4"/></g>
+<text class="lc-in" x="8" y="78">18%</text><text class="lc-in lc-in-op" x="79" y="78">82%</text>
+<text class="lc-lab" x="0" y="118">Oktatási épület</text>
+<g class="lc-bar"><rect class="lc-inv" x="0" y="128" width="101" height="34" rx="4"/><rect class="lc-op" x="103" y="128" width="257" height="34" rx="4"/></g>
+<text class="lc-in" x="8" y="150">28%</text><text class="lc-in lc-in-op" x="115" y="150">72%</text>
+<rect class="lc-inv" x="0" y="178" width="14" height="14" rx="3"/><text class="lc-key" x="20" y="190">Beruházás</text>
+<rect class="lc-op" x="110" y="178" width="14" height="14" rx="3"/><text class="lc-key" x="130" y="190">Üzemeltetés és felújítás</text>
+
+<text class="lc-cap" x="0" y="236">Ki viszi tovább az épület adatait?</text>
+<rect class="lc-box lc-box-inv" x="0" y="252" width="250" height="60" rx="8"/>
+<text class="lc-bt" x="16" y="278">Tervezés és beruházás</text><text class="lc-ba" x="16" y="299">KBM</text>
+<line class="lc-gap" x1="125" y1="316" x2="125" y2="352"/>
+<text class="lc-gap-t" x="138" y="339">adatvesztés</text>
+<rect class="lc-box" x="0" y="356" width="250" height="60" rx="8"/>
+<text class="lc-bt" x="16" y="382">Tulajdonosi szint</text><text class="lc-ba" x="16" y="403">PM / MNV</text>
+<line class="lc-gap" x1="125" y1="420" x2="125" y2="456"/>
+<text class="lc-gap-t" x="138" y="443">adatvesztés</text>
+<rect class="lc-box lc-box-op" x="0" y="460" width="250" height="60" rx="8"/>
+<text class="lc-bt" x="16" y="486">Üzemeltetés</text><text class="lc-ba" x="16" y="507">intézmények, szolgáltatók</text>
+<text class="lc-ex" x="0" y="540">például 230 kórházi telephely a KEF rendszerében</text>
+<path class="lc-bridge" d="M250,282 C300,282 312,300 312,330 L312,460 C312,484 300,490 250,490"/>
+<text class="lc-bridge-t" x="0" y="578">Híd: LEO 310, BIM-alapú adatátadás</text>
+<line class="lc-bridge" x1="0" y1="596" x2="40" y2="596"/>
+<text class="lc-gap-t" x="0" y="618">Szaggatott: itt vész el az életciklus-adat</text>
+</svg>
+      <figcaption>
+        <p class="lc-sum">Egy épület költségeinek nagyobbik része nem az építéskor, hanem a következő évtizedekben keletkezik. Az épület adatai közben két átadáson haladnak át, és szakmai tapasztalatom szerint éppen ott vesznek el, ahol a legnagyobb szükség lenne rájuk.</p>
+        <p class="lc-src">Forrás: német benchmark, fm.benchmarking 2014 (Rotermund, FH Münster; 50 év, 3,5%-os diszkontálás). Tipikus sáv: az életciklus-költség 60–80%-a üzemeltetés (WBDG/NIBS). Az átadási pontok szakmai tapasztalaton alapuló megfigyelést mutatnak.</p>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
@@ -686,6 +795,11 @@ footer { padding: 24px 0 40px; background: var(--ink); color: color-mix(in srgb,
   }
   new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 })();
+</script>
+<script>
+(function(){var f=document.querySelector('.lifecycle');if(!f)return;
+if(!('IntersectionObserver' in window)){f.classList.add('lc-on');return;}
+var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){f.classList.add('lc-on');o.disconnect();}});},{threshold:.3});o.observe(f);})();
 </script>
 </body>
 </html>
